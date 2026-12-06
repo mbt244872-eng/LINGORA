@@ -56,3 +56,4 @@ jobs:
           name: LINGORA-Pardus-DEB
           path: apps/web/src-tauri/target/release/bundle/deb/*.deb
 
+
