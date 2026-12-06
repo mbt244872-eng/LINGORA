@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '24'
       - uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
@@ -38,7 +38,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '24'
       - name: Install Linux Tauri Dependencies
         run: |
           sudo apt-get update
@@ -55,3 +55,4 @@ jobs:
         with:
           name: LINGORA-Pardus-DEB
           path: apps/web/src-tauri/target/release/bundle/deb/*.deb
+
