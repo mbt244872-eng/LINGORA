@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
-          java-version: '17'
+          java-version: '21'
       - name: Build Android APK
         working-directory: apps/web
         run: |
@@ -55,5 +55,6 @@ jobs:
         with:
           name: LINGORA-Pardus-DEB
           path: apps/web/src-tauri/target/release/bundle/deb/*.deb
+
 
 
